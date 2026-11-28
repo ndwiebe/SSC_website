@@ -67,9 +67,9 @@ If you have a specific situation that does not fit neatly (inherited collection,
 
 ## How SlabBook Helps
 
-[SlabBook](https://card-books.pages.dev/beta-apply) is the app I built for this. It logs every card with what it cost you and why you are holding it: for sale, or personal collection. When you sell, it calculates your gain. The split is recorded when you add the card, so you are not trying to figure it out in April.
+I built [SlabBook](https://card-books.pages.dev/beta-apply) for this. It logs every card with what it cost you and why you are holding it (for sale, or personal collection). When you sell, it works out your gain. You make that call when you add the card, so you are not trying to figure it out in April.
 
-It is in an invited beta right now. You can [apply for the beta](https://card-books.pages.dev/beta-apply).
+It is in an invited beta right now. You can [apply here](https://card-books.pages.dev/beta-apply) if you want in.
 
 ## Frequently Asked Questions
 

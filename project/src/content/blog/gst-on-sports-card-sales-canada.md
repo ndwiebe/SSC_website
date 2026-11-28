@@ -97,13 +97,13 @@ I know. It sounds like a lot. It's also the difference between a clean audit and
 
 This is the part where I tell you about the tool I built because I got tired of managing this in a spreadsheet that was slowly consuming my sanity.
 
-[SlabBook](https://card-books.pages.dev/beta-apply) is an inventory and bookkeeping app built for card flippers and dealers. You log each card with what you paid, plus grading and any other costs. When you sell, you record what you received and it calculates your gain.
+[SlabBook](https://card-books.pages.dev/beta-apply) tracks your card inventory and keeps the books. You log each card with what you paid, plus grading and anything else it cost you. When it sells, you just enter what you received and it works out your gain.
 
 The whole point is that you stop trying to reconstruct your cost basis in April from a stack of PayPal receipts and three different spreadsheets.
 
 If you're doing over $10,000 a year in card sales and you're not tracking properly, you're either leaving money on the table (missing deductions you could claim) or you're flying blind into a potential CRA problem.
 
-SlabBook is in an invited beta right now. You can [apply for the beta](https://card-books.pages.dev/beta-apply).
+It's in an invited beta right now. You can [apply here](https://card-books.pages.dev/beta-apply) if you want in.
 
 ## A Free Starting Point
 
