@@ -72,7 +72,7 @@ This is not complicated data. It is just a lot of rows. The challenge is buildin
 
 A Google Sheet works. I built a [free spreadsheet template](/playbook) specifically for Canadian card dealers that covers all of these fields, plus GST tracking and year-end summaries.
 
-If you want something that does not require manual entry, [Slab Savvy Tracker](/waitlist) is built for exactly this. Send a photo of your card, confirm the details, and it logs everything — cost basis, description, and all the fields your accountant will need. It is currently in development.
+If you want something built for this, [SlabBook](https://card-books.pages.dev/beta-apply) is the app I built. You log each card with what you paid, plus grading and any other costs, and it works out your cost and your gain when you sell. It is in an invited beta right now.
 
 The worst tool is no tool. Even a Notes app is better than nothing, but only barely. You need structured data that you can sort, filter, and total at year end.
 

@@ -65,11 +65,11 @@ Keep your PC separate from your inventory. Different spreadsheet tabs, different
 
 If you have a specific situation that does not fit neatly (inherited collection, one-time liquidation, mix of hobby and business), talk to a CPA who understands the hobby before you file. The [Tax Playbook](/playbook) covers the general rules so you can walk into that conversation already knowing what matters.
 
-## How Slab Savvy Tracker Helps
+## How SlabBook Helps
 
-[Slab Savvy Tracker](/waitlist) logs every card with its acquisition cost, source, and intent. When you sell, it calculates your gain and tracks it as either inventory (business income) or personal collection (capital). The distinction is built into the system so you are not trying to figure it out in April.
+[SlabBook](https://card-books.pages.dev/beta-apply) is the app I built for this. It logs every card with what it cost you and why you are holding it: for sale, or personal collection. When you sell, it calculates your gain. The split is recorded when you add the card, so you are not trying to figure it out in April.
 
-It is currently in development. [Join the waitlist](/waitlist) to get early access.
+It is in an invited beta right now. You can [apply for the beta](https://card-books.pages.dev/beta-apply).
 
 ## Frequently Asked Questions
 
