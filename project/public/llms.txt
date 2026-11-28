@@ -9,7 +9,7 @@ Key facts:
 
 ## Products & Services
 
-- [Slab Savvy Tracker](https://www.slabsavvycpa.com/waitlist): AI-powered inventory tracking for card dealers. Send a photo of a card via Telegram, confirm the details, and a spreadsheet row is created automatically with recent comparable sale prices. Currently in beta with a waitlist.
+- [SlabBook](https://www.slabsavvycpa.com/waitlist): Card inventory and bookkeeping web app for Canadian card sellers. Log each card with its cost, record sales and trades, and get a year-end package for your accountant. Currently in an invited beta. Apply at https://card-books.pages.dev/beta-apply.
 - [The Card Collector's Tax Playbook](https://www.slabsavvycpa.com/playbook): A free 62-page guide to Canadian tax rules for sports card sellers — GST/HST thresholds, capital gains, hobby-versus-business classification, deductions, and record-keeping. Includes a free Google Sheets inventory template.
 - [DisplayMyCard](https://displaymycard.com): Sister product. AI photo enhancement for sports cards — turns a smartphone photo into a professionally staged image for listings and social posts.
 
