@@ -51,7 +51,9 @@ What you cannot do is retroactively reclassify. If you bought cards as inventory
 
 ## What About Personal-Use Property?
 
-Cards you bought purely for personal enjoyment (your PC, cards you display, cards you never intended to sell) may qualify as personal-use property. Under the Income Tax Act, gains on personal-use property under $1,000 are not taxable, and losses are not deductible.
+Cards you bought purely for personal enjoyment (your PC, cards you display, cards you never intended to sell) may qualify as personal-use property. For those cards, CRA treats your cost and your sale price as at least $1,000 each. If both are $1,000 or less, there is no gain and nothing to report.
+
+If either one is over $1,000, you do the math. Say you bought a card for your PC at $1,450 and sold it for $1,975. That is a $525 capital gain, less any selling costs. The gain being under $1,000 does not make it tax-free. Losses are generally not deductible.
 
 But if you are reading this article, you are probably past the "purely personal enjoyment" stage. Once you are buying with any profit motive, the personal-use property rules do not apply.
 
@@ -83,7 +85,7 @@ That is fine and common. Keep them separate in your records. Cards you bought as
 
 ### Do I need to charge GST if my card sales are business income?
 
-Not necessarily. GST registration is required when your total commercial sales exceed [$30,000 in a year or quarter](/blog/gst-on-sports-card-sales-canada). Business income classification and GST registration are related but separate questions. You can have business income below the GST threshold.
+Not necessarily. GST registration is required when your total commercial sales exceed [$30,000 in one calendar quarter or over four quarters in a row](/blog/gst-on-sports-card-sales-canada). Business income classification and GST registration are related but separate questions. You can have business income below the GST threshold.
 
 ### What about cards I got from breaks or mystery packs?
 

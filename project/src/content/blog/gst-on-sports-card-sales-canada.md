@@ -29,9 +29,13 @@ That's the headline. But there's a layer underneath that trips a lot of people u
 
 The small supplier threshold sounds simple until you dig into it. Here's how CRA applies it.
 
-**Single quarter test.** If your revenue hits $30,000 in one quarter (January to March, April to June, July to September, or October to December), you lose small supplier status on the day you cross the line. You have 29 days to register. You charge GST on sales after that point.
+**Single quarter test.** If your sales go over $30,000 in one quarter (January to March, April to June, July to September, or October to December), you lose small supplier status right away. You charge GST on the sale that took you over, and on your taxable sales after it. You have 29 days from that sale to register.
 
-**Four consecutive quarter test.** If your total sales over any four consecutive quarters exceed $30,000, you lose small supplier status at the start of the next month after the period ends.
+Say you're at $28,650 for the quarter and you sell a card for $1,850 on November 12. That puts you at $30,500. GST applies to the full $1,850, and you register by December 11.
+
+**Four consecutive quarter test.** If your total sales over any four consecutive quarters exceed $30,000 (but no single quarter does), you stay a small supplier for one more month after the last quarter ends. You charge GST starting with your first taxable sale after that month. You have 29 days from that sale to register.
+
+Say your four quarters ending September 30 add up to $30,280. You're still a small supplier until October 31. If your next sale is November 3, you charge GST on it and register by December 2.
 
 For a flipper doing $10,000 to $25,000 a year in sales, you likely stay under. But if you're doing serious volume (buying collections, moving boxes, selling raw and slabs consistently), you may be closer than you think. Especially if you do anything else that counts as commercial activity.
 
@@ -143,7 +147,7 @@ CRA can assess you retroactively for the GST you should have collected. You woul
 
 Do you need to charge GST on sports card sales in Canada? Here's the summary.
 
-If your total commercial sales are under $30,000 per year (and per quarter), you're a small supplier. No registration. No GST.
+If your total taxable sales stay at $30,000 or less in every quarter and over any four quarters in a row, you're a small supplier. No registration. No GST.
 
 If you exceed $30,000, registration is mandatory. You charge GST on sales and you can claim input tax credits on your purchases.
 
