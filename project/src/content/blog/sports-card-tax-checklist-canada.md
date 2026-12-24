@@ -19,7 +19,7 @@ Two things to figure out first.
 
 **Are you reporting as a business or hobby?** If you are doing $10,000+ per year in card sales with intent to profit, you are almost certainly a business in CRA's eyes. Read [the full breakdown on business income vs. capital gains](/blog/sports-card-capital-gains-vs-business-income-canada) if you are not sure.
 
-**Do you need to file GST/HST?** If your commercial sales exceeded $30,000 in any four consecutive quarters, you are required to register and remit. Read [the GST guide](/blog/gst-on-sports-card-sales-canada) for the details.
+**Do you need to file GST/HST?** If your taxable sales went over $30,000 in a single quarter or over any four quarters in a row, you are required to register and remit. Read [the GST guide](/blog/gst-on-sports-card-sales-canada) for the details.
 
 Once you know those two answers, the rest is just gathering the numbers.
 
