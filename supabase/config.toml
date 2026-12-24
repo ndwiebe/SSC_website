@@ -350,6 +350,16 @@ authorization_url_path = "/oauth/consent"
 # Allow dynamic client registration
 allow_dynamic_registration = false
 
+# Both functions check their own callers, because the platform's JWT check only
+# understands the old anon/service_role keys.
+# submit-waitlist: a public form endpoint, open to anyone.
+[functions.submit-waitlist]
+verify_jwt = false
+
+# send-drip: locked by the x-drip-secret header.
+[functions.send-drip]
+verify_jwt = false
+
 [edge_runtime]
 enabled = true
 # Supported request policies: `oneshot`, `per_worker`.
