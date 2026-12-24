@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { CheckCircle, Loader2, Mail } from 'lucide-react';
 import { captureEvent } from '../lib/posthog';
+import { functionAuthHeaders, supabasePublicKey, supabaseUrl } from '../lib/supabaseKeys';
 
 export const PlaybookForm: React.FC = () => {
   const [email, setEmail] = useState('');
@@ -17,15 +18,9 @@ export const PlaybookForm: React.FC = () => {
     }
     setIsSubmitting(true);
     try {
-      const supabaseUrl = import.meta.env.PUBLIC_SUPABASE_URL;
-      const supabaseKey = import.meta.env.PUBLIC_SUPABASE_ANON_KEY;
       const res = await fetch(`${supabaseUrl}/functions/v1/submit-waitlist`, {
         method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          'Authorization': `Bearer ${supabaseKey}`,
-          'apikey': supabaseKey,
-        },
+        headers: { 'Content-Type': 'application/json', ...functionAuthHeaders(supabasePublicKey) },
         body: JSON.stringify({ email: email.trim(), source: 'playbook' }),
       });
       const data = await res.json();

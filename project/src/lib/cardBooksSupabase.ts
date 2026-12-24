@@ -1,4 +1,5 @@
 import { createClient } from '@supabase/supabase-js';
+import { cardBooksPublicKey, cardBooksUrl } from './supabaseKeys';
 
 // A SEPARATE Supabase project from src/lib/supabase.ts (this site's own
 // waitlist DB) -- this one is Nathan's private card-books bookkeeping app.
@@ -6,18 +7,15 @@ import { createClient } from '@supabase/supabase-js';
 // that project exposing exactly six columns (player, card_desc, team,
 // market_value, currency, photo_path) for cards explicitly marked for sale.
 // See that project's supabase/migrations/0007_public_catalogue.sql for the
-// full privacy rule this anon key is scoped by -- it cannot read anything
+// full privacy rule this public key is scoped by -- it cannot read anything
 // else in that project, this is not "the same access as the app".
-const cardBooksSupabaseUrl = import.meta.env.PUBLIC_CARD_BOOKS_SUPABASE_URL;
-const cardBooksSupabaseAnonKey = import.meta.env.PUBLIC_CARD_BOOKS_SUPABASE_ANON_KEY;
-
-if (!cardBooksSupabaseUrl || !cardBooksSupabaseAnonKey) {
+if (!cardBooksUrl || !cardBooksPublicKey) {
   throw new Error(
-    'Missing card-books Supabase environment variables: PUBLIC_CARD_BOOKS_SUPABASE_URL and PUBLIC_CARD_BOOKS_SUPABASE_ANON_KEY are required.'
+    'Missing card-books Supabase environment variables: PUBLIC_CARD_BOOKS_SUPABASE_URL and PUBLIC_CARD_BOOKS_SUPABASE_PUBLISHABLE_KEY are required.'
   );
 }
 
-export const cardBooksSupabase = createClient(cardBooksSupabaseUrl, cardBooksSupabaseAnonKey);
+export const cardBooksSupabase = createClient(cardBooksUrl, cardBooksPublicKey);
 
 // public_catalogue row shape (0007_public_catalogue.sql) -- mirrors that
 // view's column list exactly. photo_path is the card's full-size catalogue
